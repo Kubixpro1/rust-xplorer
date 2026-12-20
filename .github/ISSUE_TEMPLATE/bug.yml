@@ -1,0 +1,33 @@
+name: Report a bug
+description: Help reproduce a problem in Rust Xplorer on Windows.
+body:
+  - type: markdown
+    attributes:
+      value: Remove personal paths, filenames and account details from screenshots and logs.
+  - type: input
+    id: version
+    attributes:
+      label: Rust Xplorer version or commit
+      placeholder: v0.1.0-preview.1
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows build, display scale and theme
+      placeholder: Windows 11 build 26300, 125%, dark
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the view mode and whether the folder is local, on a share or in cloud storage.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual results
+    validations:
+      required: true
